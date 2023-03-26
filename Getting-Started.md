@@ -17,31 +17,31 @@ $ make
 Once you have installed nHash, you can start using it to hash files and strings. Here are some basic examples to get you started.
 
 To hash a file, use the nhash file command followed by the path to the file. By default, nHash will use the SHA-256 algorithm.
-
 ```bash
-$ nhash file /path/to/file
+$ nhash hash calc --file /path/to/file
 ```
 
-You can specify a different hashing algorithm using the -a or --algorithm option, followed by the algorithm name.
+You can specify a different hashing algorithm using the `-t` or `--type` option, followed by the algorithm name.
+```bash
+$ nhash hash calc --file /path/to/file --type sha1
+```
 
-css
-Copy code
-$ nhash file /path/to/file --algorithm sha1
 To hash a string, use the nhash string command followed by the string you want to hash.
+```bash
+$ nhash hash calc "hello world"
+```
 
-c
-Copy code
-$ nhash string "hello world"
 You can also pipe input into nHash using the standard Linux pipe operator.
+```bash
+$ echo "hello world" | nhash encode base64
+```
 
-php
-Copy code
-$ echo "hello world" | nhash string
-Command Options
-nHash provides various options that you can use to customize its behavior. Here are some of the most commonly used options.
+### Command Options
+nHash provides various options that you can use to customize its behavior. Here are some of the global commonly used options.
 
--a, --algorithm: Specifies the hashing algorithm to use.
 -o, --output: Writes the output to a file instead of printing it to the console.
+
 -h, --help: Displays the help message and exits.
-Conclusion
-nHash is a powerful tool for hashing files and strings in Linux. With its easy-to-use command-line interface and support for multiple hashing algorithms, it's an essential tool for any developer or system administrator.
+
+### Conclusion
+nHash is a powerful tool that provides various hash and text utilities in Linux and Windows. Its easy-to-use command-line interface and support for multiple hashing algorithms, encode methods, powerful password generator, etc make it an essential tool for any developer or system administrator.
