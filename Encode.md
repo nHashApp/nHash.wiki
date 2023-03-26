@@ -19,13 +19,13 @@ The `base64` subcommand provides the ability to encode/decode a Base64 string. T
 
 
 To encode:
-```bash
+```shell
 nhash encode base64 "Hello, World!"
 ```
 
 
 To decode:
-```bash
+```shell
 nhash encode base64 SGVsbG8sIFdvcmxkIQ==
 ```
 
@@ -35,12 +35,12 @@ nhash encode base64 SGVsbG8sIFdvcmxkIQ==
 The `url` subcommand provides the ability to encode/decode a URL string. The required argument for this subcommand is the text to encode/decode.
 
 To encode:
-```bash
+```shell
 nhash encode url "https://github.com"
 ```
 
 To decode:
-```bash
+```shell
 nhash encode url https%3A%2F%2Fgithub.com
 ```
 

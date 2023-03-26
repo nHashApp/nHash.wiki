@@ -17,22 +17,22 @@ $ make
 Once you have installed nHash, you can start using it to hash files and strings. Here are some basic examples to get you started.
 
 To hash a file, use the nhash file command followed by the path to the file. By default, nHash will use the SHA-256 algorithm.
-```bash
+```shell
 nhash hash calc --file /path/to/file
 ```
 
 You can specify a different hashing algorithm using the `-t` or `--type` option, followed by the algorithm name.
-```bash
+```shell
 nhash hash calc --file /path/to/file --type sha1
 ```
 
 To hash a string, use the nhash string command followed by the string you want to hash.
-```bash
+```shell
 nhash hash calc "hello world"
 ```
 
 You can also pipe input into nHash using the standard Linux pipe operator.
-```bash
+```shell
 echo "hello world" | nhash encode base64
 ```
 

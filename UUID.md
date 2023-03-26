@@ -3,7 +3,7 @@ The **uuid** sub-command of nHash generates Universally Unique Identifiers (UUID
 ### Usage
 To use the **uuid** sub-command, type the following command in the terminal:
 
-```bash
+```shell
 nhash uuid [options]
 ```
 
@@ -19,7 +19,7 @@ The **uuid** sub-command supports the following options:
 
 ### Examples
 Generate a version 1 UUID with hyphens:
-```bash
+```shell
 nhash uuid --version V1
 ```
 

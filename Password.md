@@ -1,7 +1,7 @@
 `nhash password` is a sub-command of nHash tool used to generate a random password with various options such as password length, prefix, suffix, and character set.
 
 ### Usage
-```bash
+```shell
 nhash password [options]
 ```
 
@@ -21,21 +21,21 @@ Note that all options are optional and the default values are set to generate a 
 
 ### Examples
 Generate a random password with a length of 12 characters, including uppercase letters, lowercase letters, and numbers:
-```bash
+```shell
 nhash password --length 12 --no-special
 ```
 
 Generate a random password with a length of 8 characters, including only uppercase letters:
-```bash
+```shell
 nhash password --length 8 --no-lower --no-number --no-special
 ```
 
 Generate a random password with a custom character set and a length of 10 characters:
-```bash
+```shell
 nhash password --custom abc123 --length 10
 ```
 
 Generate a random password with a length of 20 characters and a prefix and suffix:
-```bash
+```shell
 nhash password --length 20 --prefix "nHash-" --suffix "-2023"
 ```

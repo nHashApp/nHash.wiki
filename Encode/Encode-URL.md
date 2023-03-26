@@ -1,7 +1,7 @@
 `nhash encode url` is a sub-command of the nhash tool that allows users to perform URL encoding and decoding.
 
 ## Usage
-```bash
+```shell
 nhash encode url <text> [options]
 ```
 
@@ -15,7 +15,7 @@ nhash encode url <text> [options]
 
 ## Examples
 ### URL encoding
-```bash
+```shell
 nhash encode url "Hello World!"
 ```
 
@@ -26,7 +26,7 @@ Hello%20World%21
 ```
 
 ### URL decoding
-```bash
+```shell
 nhash encode url --decode "Hello%20World%21"
 ```
 
@@ -37,7 +37,7 @@ Hello World!
 ```
 
 ### Writing output to a file
-```bash
+```shell
 nhash encode url "Hello World!" --output output.txt
 ```
 
