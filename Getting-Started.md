@@ -39,9 +39,11 @@ $ echo "hello world" | nhash encode base64
 ### Command Options
 nHash provides various options that you can use to customize its behavior. Here are some of the global commonly used options.
 
+```
 -o, --output: Writes the output to a file instead of printing it to the console.
 
 -h, --help: Displays the help message and exits.
+```
 
 ### Conclusion
 nHash is a powerful tool that provides various hash and text utilities in Linux and Windows. Its easy-to-use command-line interface and support for multiple hashing algorithms, encode methods, powerful password generator, etc make it an essential tool for any developer or system administrator.
