@@ -1,0 +1,44 @@
+`nhash encode url` is a sub-command of the nhash tool that allows users to perform URL encoding and decoding.
+
+## Usage
+```bash
+nhash encode url <text> [options]
+```
+
+## Arguments
+* `<text>`: The text to be encoded or decoded.
+
+## Options
+* `--decode`: If this option is provided, the command will decode the text instead of encoding it.
+* `--output <output>`: Write the output to a file instead of printing it on the console.
+* `-?, -h, --help`: Show help and usage information.
+
+## Examples
+### URL encoding
+```bash
+nhash encode url "Hello World!"
+```
+
+Output:
+
+```
+Hello%20World%21
+```
+
+### URL decoding
+```bash
+nhash encode url --decode "Hello%20World%21"
+```
+
+Output:
+
+```
+Hello World!
+```
+
+### Writing output to a file
+```bash
+nhash encode url "Hello World!" --output output.txt
+```
+
+This will write the output to a file named output.txt instead of printing it on the console.
