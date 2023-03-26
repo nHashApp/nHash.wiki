@@ -1,14 +1,14 @@
-The **uuid** sub-command of nHash generates Universally Unique Identifiers (UUIDs) with versions 1 to 5. UUIDs are commonly used as identifiers in computer systems and are designed to be unique across both space and time.
+The 'uuid' sub-command of nHash generates Universally Unique Identifiers (UUIDs) with versions 1 to 5. UUIDs are commonly used as identifiers in computer systems and are designed to be unique across both space and time.
 
 ### Usage
-To use the **uuid** sub-command, type the following command in the terminal:
+To use the 'uuid' sub-command, type the following command in the terminal:
 
 ```shell
 nhash uuid [options]
 ```
 
 ### Options
-The **uuid** sub-command supports the following options:
+The 'uuid' sub-command supports the following options:
 
 * `--bracket`: Generates UUIDs with brackets.
 * `--no-hyphen`: Generates UUIDs without hyphens.
