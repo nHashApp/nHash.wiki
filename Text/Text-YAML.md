@@ -36,7 +36,7 @@ nhash text yaml --file input.yaml
 
 3. To convert YAML text to JSON, use the `--convert JSON` option:
 ```shell
-nhash text yaml --convert JSON 'name: John Doe
+nhash text yaml --convert json 'name: John Doe
 age: 30'
 ```
 
