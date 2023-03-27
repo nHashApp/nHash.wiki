@@ -37,10 +37,10 @@ nhash text json '{"name": "John Doe", "age": 30}' --output output.txt
 
 5. Print pretty JSON representation:
 ```shell
-nhash text json '{"name": "John Doe", "age": 30}' --print Pretty
+nhash text json '{"name": "John Doe", "age": 30}' --print pretty
 ```
 
 6. Print compact JSON representation:
 ```shell
-nhash text json '{"name": "John Doe", "age": 30}' --print Compact
+nhash text json '{"name": "John Doe", "age": 30}' --print compact
 ```
