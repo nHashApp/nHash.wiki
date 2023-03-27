@@ -16,11 +16,11 @@ nhash encode base64 <text> [options]
 ## Examples
 1. Encoding a string in Base64:
 ```shell
-nhash encode base64 "Hello, World!"
+nhash encode base64 "Hello, World"
 ```
 Output:
 ```
-SGVsbG8sIFdvcmxkIQ==
+SGVsbG8sIFdvcmxk
 ```
 
 2. Decoding a Base64 string:
@@ -34,7 +34,7 @@ Hello, World!
 
 3. Encoding a string and writing the output to a file:
 ```shell
-nhash encode base64 "Hello, World!" --output encoded.txt
+nhash encode base64 "Hello, World" --output encoded.txt
 ```
 Output:
 
