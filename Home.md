@@ -1,9 +1,9 @@
 nHash is a command-line tool for hashing files and strings in Linux. This guide will help you get started with nHash and show you how to use its various features.
 
 ## Installation
-To use nHash, you must first download and install it on your Linux system. The easiest way to do this is by downloading the latest release from the [releases page](https://github.com/nHashApp/nHash/releases/latest) and extracting the binary to your preferred location.
+To use nHash, you must first download and install it on your Linux or Windows system. The easiest way to do this is by downloading the latest release from the [releases page](https://github.com/nHashApp/nHash/releases/latest) and extracting the binary to your preferred location.
 
-<!-- Alternatively, you can build nHash from source by cloning the repository and running the make command. -->
+<!-- Alternatively, you can build nHash from the source by cloning the repository and running the make command. -->
 
 <!--
 shell
