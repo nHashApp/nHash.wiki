@@ -36,7 +36,7 @@ Output:
 
 3. Verify a checksum:
 ```shell
-nhash hash checksum -v "Hello, World" -t md5
+nhash h ch "Hello, World" -t md5 -v 82BB413746AEE42F89DEA2B59614F9EF
 ```
 
 4. Calculate multiple checksums at once:
