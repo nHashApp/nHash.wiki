@@ -9,8 +9,8 @@ nhash encode base64 <text> [options]
 * `<text>`: Text to encode or decode in Base64 format.
 
 ## Options
-* `--decode`: Decodes the Base64 text instead of encoding it.
-* `--output <output>`: File name to write the output to.
+* `-d, --decode`: Decodes the Base64 text instead of encoding it.
+* `-o, --output <output>`: File name to write the output to.
 * `-?, -h, --help`: Show help and usage information.
 
 ## Examples
