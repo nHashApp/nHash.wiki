@@ -25,7 +25,7 @@ SGVsbG8sIFdvcmxkIQ==
 
 2. Decoding a Base64 string:
 ```shell
-nhash encode base64 SGVsbG8sIFdvcmxkIQ== --decode
+nhash encode base64 SGVsbG8sIFdvcmxkIQ== -d
 ```
 Output:
 ```
@@ -42,7 +42,7 @@ The encoded text is written to the encoded.txt file.
 
 4. Decoding a Base64 string and writing the output to a file:
 ```shell
-nhash encode base64 SGVsbG8sIFdvcmxkIQ== --decode --output decoded.txt
+nhash encode base64 SGVsbG8sIFdvcmxkIQ== -d --output decoded.txt
 ```
 Output:
 
