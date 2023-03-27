@@ -12,15 +12,15 @@ The `uuid` sub-command supports the following options:
 
 * `--bracket`: Generates UUIDs with brackets.
 * `--no-hyphen`: Generates UUIDs without hyphens.
-* `--version <All|V1|V2|V3|V4|V5>`: Selects UUID version. By default, all versions are generated.
-* `--output <output>`: Specifies the file name to write output to.
+* `-v, --version <All|V1|V2|V3|V4|V5>`: Selects UUID version. By default, all versions are generated.
+* `-o, --output <output>`: Specifies the file name to write output to.
 * `-?, -h, --help`: Displays help and usage information.
 
 
 ### Examples
 Generate a version 1 UUID with hyphens:
 ```shell
-nhash uuid --version V1
+nhash uuid -v V1
 ```
 
 Generate a version 4 UUID without hyphens:
