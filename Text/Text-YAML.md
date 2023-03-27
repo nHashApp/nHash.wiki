@@ -51,7 +51,7 @@ Output:
 4. To write the output to a file, use the `--output` option:
 ```shell
 nhash text yaml 'name: John Doe
-age: 30' --c JSON --output output.json
+age: 30' -c JSON --output output.json
 ```
 
 The output will be written to `output.json`.
