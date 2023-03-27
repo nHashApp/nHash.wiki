@@ -9,8 +9,8 @@ nhash encode html <text> [options]
 * `<text>`: Text to be encoded or decoded.
 
 ## Options
-* `--decode`: If this option is provided, the input text is expected to be HTML-encoded and will be decoded instead of being encoded.
-* `--output <output>`: If this option is provided, the output will be written to the specified file.
+* `-d, --decode`: If this option is provided, the input text is expected to be HTML-encoded and will be decoded instead of being encoded.
+* `-o, --output <output>`: If this option is provided, the output will be written to the specified file.
 * `-?, -h, --help`: Show help and usage information.
 
 ## Examples
@@ -26,7 +26,7 @@ Output:
 
 2. Decoding HTML
 ```shell
-nhash encode html --decode "&lt;h1&gt;Hello World&lt;/h1&gt;"
+nhash encode html -d "&lt;h1&gt;Hello World&lt;/h1&gt;"
 ```
 
 Output:
