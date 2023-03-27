@@ -17,11 +17,11 @@ The checksum sub-command supports the following options:
 ## Examples
 1. Calculate the MD5 checksum of a given text:
 ```shell
-nhash hash checksum "Hello, World!" --type md5
+nhash hash checksum "Hello, World" --type md5
 ```
 Output:
 ```
-65A8E27D8879283831B664BD8B7f0AD4
+82BB413746AEE42F89DEA2B59614F9EF
 ```
 
 2. Calculate the SHA-1 checksum of a file:
@@ -36,7 +36,7 @@ Output:
 
 3. Verify a checksum:
 ```shell
-nhash hash checksum --verify "Hello, World!" --type md5
+nhash h ch "Hello, World" -t md5 -v 82BB413746AEE42F89DEA2B59614F9EF
 ```
 
 4. Calculate multiple checksums at once:
