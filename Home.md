@@ -16,7 +16,7 @@ $ make
 ## Basic Usage
 Once you have installed nHash, you can start using it to hash files and strings. Here are some basic examples to get you started.
 
-To hash a file, use the nhash file command followed by the path to the file. By default, nHash will use the SHA-256 algorithm.
+To hash a file, use the `nhash file` command followed by the path to the file. By default, nHash will use the SHA-256 algorithm.
 ```shell
 nhash hash calc --file /path/to/file
 ```
@@ -26,7 +26,7 @@ You can specify a different hashing algorithm using the `-t` or `--type` option,
 nhash hash calc --file /path/to/file --type sha1
 ```
 
-To hash a string, use the nhash string command followed by the string you want to hash.
+To hash a string, use the `nhash hash calc string` command followed by the string you want to hash.
 ```shell
 nhash hash calc "hello world"
 ```
