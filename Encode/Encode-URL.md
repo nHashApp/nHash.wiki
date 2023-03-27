@@ -9,8 +9,8 @@ nhash encode url <text> [options]
 * `<text>`: The text to be encoded or decoded.
 
 ## Options
-* `--decode`: If this option is provided, the command will decode the text instead of encoding it.
-* `--output <output>`: Write the output to a file instead of printing it on the console.
+* `-d, --decode`: If this option is provided, the command will decode the text instead of encoding it.
+* `-o, --output <output>`: Write the output to a file instead of printing it on the console.
 * `-?, -h, --help`: Show help and usage information.
 
 ## Examples
@@ -27,7 +27,7 @@ Hello%20World%21
 
 ### URL decoding
 ```shell
-nhash encode url --decode "Hello%20World%21"
+nhash encode url -d "Hello%20World%21"
 ```
 
 Output:

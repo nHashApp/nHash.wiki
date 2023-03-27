@@ -9,9 +9,9 @@ nhash text xml [<text>] [options]
 * `<text>`: The XML text for processing. This is an optional argument. If this argument is not provided, the command will read the input data from standard input.
 
 ## Options
-* `--file <file>`: The name of the file to read XML data from.
-* `--convert <JSON|XML|YAML>`: The format to convert XML data to. The possible options are `JSON` and `YAML`.
-* `--output <output>`: The name of the file to write the output to.
+* `-f, --file <file>`: The name of the file to read XML data from.
+* `-c, --convert <JSON|XML|YAML>`: The format to convert XML data to. The possible options are `JSON` and `YAML`.
+* `-o, --output <output>`: The name of the file to write the output to.
 * `-?, -h, --help`: Shows help and usage information.
 
 ## Examples
@@ -33,7 +33,7 @@ This will convert the XML data to JSON:
 
 2.  Reading XML from a file
 ```shell
-nhash text xml --file mydata.xml --convert yaml --output mydata.yaml
+nhash text xml -f mydata.xml -c yaml --output mydata.yaml
 ```
 This will read the XML data from the file `mydata.xml`, convert it to YAML, and write the output to `mydata.yaml`.
 

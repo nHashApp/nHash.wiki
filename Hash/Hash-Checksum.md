@@ -8,16 +8,16 @@ nhash hash checksum [<text>] [options]
 ## Options
 The checksum sub-command supports the following options:
 
-* `--file <file>`: Use the specified file to calculate the checksum.
-* `--lower`: Generate the checksum in lower case.
-* `--type <type>`: Use the specified checksum algorithm. Supported values are: Adler32, All, CRC32, CRC8, Fletcher16, Fletcher32, MD5, and SHA1. The default value is `All`.
-* `--verify <verify>`: Use the checksum type provided to verify your checksum.
-* `--output <output>`: Write the checksum output to the specified file.
+* `-f, --file <file>`: Use the specified file to calculate the checksum.
+* `--lower`: Generate the checksum in lowercase.
+* `-t, --type <type>`: Use the specified checksum algorithm. Supported values are: Adler32, All, CRC32, CRC8, Fletcher16, Fletcher32, MD5, and SHA1. The default value is `All`.
+* `-v, --verify <verify>`: Use the checksum type provided to verify your checksum.
+* `-o, --output <output>`: Write the checksum output to the specified file.
 
 ## Examples
 1. Calculate the MD5 checksum of a given text:
 ```shell
-nhash hash checksum "Hello, World" --type md5
+nhash hash checksum "Hello, World" -t md5
 ```
 Output:
 ```
@@ -26,7 +26,7 @@ Output:
 
 2. Calculate the SHA-1 checksum of a file:
 ```shell
-nhash hash checksum --file /path/to/file.txt --type sha1
+nhash hash checksum -f /path/to/file.txt -t sha1
 ```
 
 Output:
@@ -36,12 +36,12 @@ Output:
 
 3. Verify a checksum:
 ```shell
-nhash h ch "Hello, World" -t md5 -v 82BB413746AEE42F89DEA2B59614F9EF
+nhash hash checksum -v "Hello, World" -t md5
 ```
 
 4. Calculate multiple checksums at once:
 ```shell
-nhash hash checksum --file /path/to/file.txt --type all
+nhash hash checksum -f /path/to/file.txt -t all
 ```
 
 Output:

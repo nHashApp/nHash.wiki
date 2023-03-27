@@ -7,18 +7,18 @@ nhash text humanize <type> <text> [options]
 
 The command takes two mandatory arguments: `<type>` and `<text>`. The `<type>` argument specifies the type of humanization that you want to apply to the given `<text>`. The following are the available humanization options:
 
-* `Camel`: Convert the text into camelCase.
-* `Dehumanize`: Convert the text from humanized format to a normal string.
-* `Humanize`: Convert the text into a humanized form.
-* `Hyphenate`: Convert the text into kebab-case.
-* `Kebab`: Convert the text into kebab-case.
-* `Lowercase`: Convert the text into lowercase.
-* `Pascal`: Convert the text into PascalCase.
-* `Underscore`: Convert the text into snake_case.
-* `Uppercase`: Convert the text into UPPERCASE.
+* `camel`: Convert the text into camelCase.
+* `dehumanize`: Convert the text from humanized format to a normal string.
+* `humanize`: Convert the text into a humanized form.
+* `hyphenate`: Convert the text into a kebab case.
+* `kebab`: Convert the text into kebab-case.
+* `lowercase`: Convert the text into lowercase.
+* `pascal`: Convert the text into PascalCase.
+* `underscore`: Convert the text into snake_case.
+* `uppercase`: Convert the text into UPPERCASE.
 
 ## Options
-* `--output <output>`: File name for writing the output.
+* `-o, --output <output>`: File name for writing the output.
 * `-?, -h, --help`: Show help and usage information.
 
 ## Arguments

@@ -9,9 +9,9 @@ nhash text yaml [<text>] [options]
 * `<text>`: Optional. The YAML text to be processed.
 
 ## Options
-* `--file <file>`: The name of a file to read the YAML text from.
-* `--convert <JSON|XML|YAML>`: Convert the YAML text to the specified format (JSON, XML).
-* `--output <output>`: The name of a file to write the output to.
+* `-f, --file <file>`: The name of a file to read the YAML text from.
+* `-c, --convert <JSON|XML|YAML>`: Convert the YAML text to the specified format (JSON, XML).
+* `-o, --output <output>`: The name of a file to write the output to.
 * `-?, -h, --help`: Show help and usage information.
 
 ## Examples
@@ -29,15 +29,15 @@ name: John Doe
 age: 30
 ```
 
-2. To read YAML text from a file, use the `--file` option:
+2. To read YAML text from a file, use the `-f or --file` option:
 ```shell
-nhash text yaml --file input.yaml
+nhash text yaml -f input.yaml
 ```
 
 3. To convert YAML text to JSON, use the `--convert JSON` option:
 ```shell
-nhash text yaml --convert json 'name: John Doe
-age: 30'
+nhash text yaml 'name: John Doe
+age: 30' -c json
 ```
 
 Output:
@@ -50,8 +50,8 @@ Output:
 ```
 4. To write the output to a file, use the `--output` option:
 ```shell
-nhash text yaml --convert JSON --output output.json 'name: John Doe
-age: 30'
+nhash text yaml 'name: John Doe
+age: 30' -c JSON --output output.json
 ```
 
 The output will be written to `output.json`.

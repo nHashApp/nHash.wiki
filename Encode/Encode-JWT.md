@@ -9,7 +9,7 @@ Where `<token>` is the JWT token you want to decode.
 
 ## Options
 * `--no-summary`: If this flag is provided, the decoded information will not be displayed in a human-readable format.
-* `--output <output>`: This flag allows you to save the output of the command to a file.
+* `-o, --output <output>`: This flag allows you to save the output of the command to a file.
 * `-?, -h, --help`: This flag displays the help and usage information for the sub-command.
 
 ## Example
@@ -19,7 +19,7 @@ nhash encode jwt eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIi
 ```
 This will output the decoded information of the JWT token:
 
-```json
+```
 Header: (ALGORITHM & TOKEN TYPE)
 {
   "alg": "HS256",

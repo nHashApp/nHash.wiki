@@ -10,9 +10,9 @@ nhash text json [<text>] [options]
 
 ## Options
 * `--print <Compact|Pretty>`: Print the JSON representation in a pretty or compact format.
-* `--file <file>`: File name for reading JSON from.
-* `--convert <JSON|XML|YAML>`: Convert the JSON text to other formats (YAML or XML).
-* `--output <output>`: File name for writing the output.
+* `-f, --file <file>`: File name for reading JSON from.
+* `-c, --convert <JSON|XML|YAML>`: Convert the JSON text to other formats (YAML or XML).
+* `-o, --output <output>`: File name for writing the output.
 * `-?, -h, --help`: Show help and usage information.
 
 ## Examples
@@ -23,11 +23,11 @@ nhash text json '{"name": "John Doe", "age": 30}'
 
 2. Read JSON from a file:
 ```shell
-nhash text json --file data.json
+nhash text json -f data.json
 ```
 3. Convert JSON to YAML:
 ```shell
-nhash text json '{"name": "John Doe", "age": 30}' --convert YAML
+nhash text json '{"name": "John Doe", "age": 30}' -c yaml
 ```
 
 4. Write the output to a file:
@@ -37,10 +37,10 @@ nhash text json '{"name": "John Doe", "age": 30}' --output output.txt
 
 5. Print pretty JSON representation:
 ```shell
-nhash text json '{"name": "John Doe", "age": 30}' --print Pretty
+nhash text json '{"name": "John Doe", "age": 30}' --print pretty
 ```
 
 6. Print compact JSON representation:
 ```shell
-nhash text json '{"name": "John Doe", "age": 30}' --print Compact
+nhash text json '{"name": "John Doe", "age": 30}' --print compact
 ```
