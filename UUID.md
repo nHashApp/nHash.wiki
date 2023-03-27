@@ -12,7 +12,7 @@ The `uuid` sub-command supports the following options:
 
 * `--bracket`: Generates UUIDs with brackets.
 * `--no-hyphen`: Generates UUIDs without hyphens.
-* `-v, --version <All|V1|V2|V3|V4|V5>`: Selects UUID version. By default, all versions are generated.
+* `-v, --version <All|V1|V2|V3|V4|V5>`: Selects UUID version. By default, `all` versions are generated.
 * `-o, --output <output>`: Specifies the file name to write output to.
 * `-?, -h, --help`: Displays help and usage information.
 
