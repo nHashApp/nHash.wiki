@@ -27,7 +27,7 @@ nhash text json -f data.json
 ```
 3. Convert JSON to YAML:
 ```shell
-nhash text json '{"name": "John Doe", "age": 30}' -c YAML
+nhash text json '{"name": "John Doe", "age": 30}' -c yaml
 ```
 
 4. Write the output to a file:
