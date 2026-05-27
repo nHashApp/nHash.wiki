@@ -1,46 +1,37 @@
-nHash is a command-line tool for hashing files and strings in Linux. This guide will help you get started with nHash and show you how to use its various features.
+# ⚡ nHash CLI Technical Wiki
 
-## Installation
-To use nHash, you must first download and install it on your Linux or Windows system. The easiest way to do this is by downloading the latest release from the [releases page](https://github.com/nHashApp/nHash/releases/latest) and extracting the binary to your preferred location.
+Welcome to the official technical wiki for **nHash** - a highly optimized, fully modular, and premium command-line utility. 
 
-<!-- Alternatively, you can build nHash from the source by cloning the repository and running the make command. -->
+---
 
-<!--
-shell
-Copy code
-$ git clone https://github.com/username/nhash.git
-$ cd nhash
-$ make
--->
+This wiki covers detailed syntax, input arguments, option parameters, and real-world examples for all **11 category modules** and their **78 specialized subcommands**.
 
-## Basic Usage
-Once you have installed nHash, you can start using it to hash files and strings. Here are some basic examples to get you started.
+### 🗺️ Modules & Subcommands Index
 
-To hash a file, use the `nhash hash calc --file` command followed by the path to the file. By default, nHash will use the SHA-256 algorithm.
-```shell
-nhash hash calc --file /path/to/file
+| Category Module | Description & Link | Quick Subcommand Access |
+| :--- | :--- | :--- |
+| [**`art`**](./art/art.md) | 🎨 Art & Visual Utilities | [`ascii`](./art/ascii.md), [`box`](./art/box.md), [`table`](./art/table.md), [`gradient`](./art/gradient.md) |
+| [**`convert`**](./convert/convert.md) | ⚡ Data Conversion & Formatting | [`base-n`](./convert/base-n.md), [`format`](./convert/format.md), [`encode-base32`](./convert/encode-base32.md), [`encode-base36`](./convert/encode-base36.md), [`encode-base45`](./convert/encode-base45.md), [`encode-base58`](./convert/encode-base58.md), [`encode-base62`](./convert/encode-base62.md), [`encode-base64`](./convert/encode-base64.md), [`encode-base85`](./convert/encode-base85.md), [`encode-base91`](./convert/encode-base91.md), [`encode-bintext`](./convert/encode-bintext.md), [`encode-hex`](./convert/encode-hex.md), [`encode-html`](./convert/encode-html.md), [`encode-jwt`](./convert/encode-jwt.md), [`encode-morse`](./convert/encode-morse.md), [`encode-punycode`](./convert/encode-punycode.md), [`encode-rot13`](./convert/encode-rot13.md), [`encode-url`](./convert/encode-url.md) |
+| [**`crypto`**](./crypto/crypto.md) | 🔒 High-Security Cryptography | [`cipher`](./crypto/cipher.md), [`hash-calc`](./crypto/hash-calc.md), [`hash-checksum`](./crypto/hash-checksum.md), [`hmac`](./crypto/hmac.md), [`password`](./crypto/password.md), [`signature`](./crypto/signature.md) |
+| [**`date`**](./date/date.md) | 📅 Calendar & Datetime Calculations | [`epoch`](./date/epoch.md), [`convert`](./date/convert.md), [`diff`](./date/diff.md), [`timezone`](./date/timezone.md), [`iso`](./date/iso.md), [`add`](./date/add.md), [`workdays`](./date/workdays.md) |
+| [**`dev`**](./dev/dev.md) | 💻 Developer Diagnostics | [`cron`](./dev/cron.md), [`regex`](./dev/regex.md), [`color`](./dev/color.md), [`semver`](./dev/semver.md), [`number`](./dev/number.md) |
+| [**`file`**](./file/file.md) | 📁 Filesystem Operations | [`type`](./file/type.md), [`tree`](./file/tree.md), [`dedup`](./file/dedup.md), [`search`](./file/search.md), [`rename`](./file/rename.md), [`integrity`](./file/integrity.md) |
+| [**`id`**](./id/id.md) | 🆔 Unique Identifier Tools | [`uuid`](./id/uuid.md), [`inspect`](./id/inspect.md), [`cuid`](./id/cuid.md), [`snowflake`](./id/snowflake.md), [`totp`](./id/totp.md) |
+| [**`math`**](./math/math.md) | 🧮 Calculator & Solvers | [`evaluate`](./math/evaluate.md), [`prime`](./math/prime.md), [`fibonacci`](./math/fibonacci.md), [`factor`](./math/factor.md) |
+| [**`net`**](./net/net.md) | 🌐 Network Analysis Utilities | [`ip`](./net/ip.md), [`dns`](./net/dns.md), [`port`](./net/port.md), [`whois`](./net/whois.md), [`ping`](./net/ping.md), [`ssl`](./net/ssl.md), [`cidr`](./net/cidr.md), [`mac`](./net/mac.md) |
+| [**`sys`**](./sys/sys.md) | 🖥️ System Diagnostics | [`info`](./sys/info.md), [`env`](./sys/env.md), [`process`](./sys/process.md) |
+| [**`text`**](./text/text.md) | 📝 Text & String Processors | [`case`](./text/case.md), [`stats`](./text/stats.md), [`wordfreq`](./text/wordfreq.md), [`count`](./text/count.md), [`escape`](./text/escape.md), [`diff`](./text/diff.md), [`palindrome`](./text/palindrome.md), [`slug`](./text/slug.md), [`humanize`](./text/humanize.md), [`lorem`](./text/lorem.md), [`json`](./text/json.md), [`yaml`](./text/yaml.md), [`xml`](./text/xml.md) |
+
+## 🛠️ Global Execution Tips
+
+### 💾 Saving Output to a File
+All commands natively support the `--output` or `-o` option to dump terminal outputs directly into a text file:
+```bash
+nhash dev color "#FF5733" --output color_swatch.txt
 ```
 
-You can specify a different hashing algorithm using the `-t` or `--type` option, followed by the algorithm name.
-```shell
-nhash hash calc --file /path/to/file --type sha1
+### 🧩 Command Aliases
+For fast workflows, use short module and command aliases (e.g. `e` for `encode`, `b64` for `base64`, `t` for `text`):
+```bash
+nhash conv e b64 "hello"
 ```
-
-To hash a string, use the `nhash hash calc string` command followed by the string you want to hash.
-```shell
-nhash hash calc "hello world"
-```
-
-You can also pipe input into nHash using the standard Linux pipe operator.
-```shell
-echo "hello world" | nhash encode base64
-```
-
-## Command Options
-nHash provides various options that you can use to customize its behavior. Here are some of the global commonly used options.
-
-* `-o, --output`: Writes the output to a file instead of printing it to the console.
-* `-h, --help`: Displays the help message and exits.
-
-## Conclusion
-nHash is a powerful tool that provides various hash and text utilities in Linux and Windows. Its easy-to-use command-line interface and support for multiple hashing algorithms, encode methods, powerful password generator, etc make it an essential tool for any developer or system administrator.
